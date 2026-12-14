@@ -1,1 +1,20 @@
-/* Add CSS Styling */
+
+p {
+    background-color: aquamarine;
+
+}
+
+.cooler {
+    font-size: large;
+}
+
+#oneID {
+    color: blue;
+    font-style: initial;
+}
+
+#twoID {
+    color: blueviolet;
+    font-size: small;
+    
+}
